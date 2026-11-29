@@ -78,6 +78,12 @@ p {
     font-size: 24px;
 }
 
+.nav-button {
+    background-color: var(--color-primary);
+    padding: 1px 4px;
+    border-radius: 16px;
+}
+
 /* Hero */
 .hero-content {
     margin: auto;
@@ -161,12 +167,12 @@ h1 {
 .hero-content-destination {
     margin-top: 100px;
     max-width: 800px;
-    margin-left: 60px;
+    margin-left: 100px;
 }
 
 .hero-content-text {
     max-width: 800px;
-    margin-left: 60px;
+    margin-left: 100px;
 }
 
 /* button hero */
@@ -238,7 +244,7 @@ h1 {
     height: 500px;
     object-fit: cover;
     border-radius: 8px;
-    border: 2px solid var(--color-primary);
+    border: 1px solid var(--color-primary);
     box-sizing: border-box;
 }
 
@@ -305,25 +311,35 @@ h1 {
 }
 
 /* About us */
+.head-about {
+    font-weight: 700;
+    color: var(--color-primary);
+    padding-top: 50px;
+}
+
+.about {
+    margin: 0 auto;
+    max-width: 1800px;
+}
+
 .about-wrapper {
     width: 100%;
     min-height: 100vh;
     gap: 36px;
 }
 
-.bagian-kiri,.bagian-kanan {
-    margin: auto;
-    height: 100vh;
-}
-
-.baground-kanan {
+.background-kanan {
     background-color: #ffffff;
-    padding: 16px 16px;
+    padding: 30px 30px;
     max-width: 750px;
 }
 
+.background-kanan p {
+    font-weight: 500;
+    padding-bottom: 30px;
+}
+
 .bagian-kanan p {
-    max-width: 700px;
     color: var(--color-primary);
 }
 
@@ -334,15 +350,14 @@ h1 {
 
 .about-card {
     flex-wrap: wrap;
-    gap: 16px;
+    gap: 20px;
     margin: 0 auto;
-    padding: 30px 0;
 }
 
 .about-item {
-    gap: 6px;
+    gap: 20px;
     padding: 24px 8px;
-    border-bottom: 3px solid rgba(0, 0, 0, 0.14);
+    border-bottom: 2px solid rgba(0, 0, 0, 0.14);
     border-radius: 16px;
     box-shadow: 0 5px 18px rgba(18, 55, 42, 0.06);
     width: 48%;
@@ -352,7 +367,7 @@ h1 {
 
 .about-item i {
     font-size: 40px;
-    color: var(--color-primary);
+    color: var(--color-accent);
 }
 
 .about-item:hover {
@@ -369,6 +384,11 @@ h2 {
 
 .desc {
     color: var(--color-primary);
+    font-weight: 500;
+}
+
+.desc h6 {
+    font-weight: 600;
 }
 
 /* Destinations */
@@ -507,6 +527,83 @@ h2 {
     z-index: 2;
 }
 
+/* Modal destination + packages */
+.modal-content {
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.modal-content > .row {
+    --bs-gutter-x: 0;
+}
+
+.destination-modal .modal-dialog {
+    max-width: 1000px;
+}
+
+.modal-backdrop.show {
+    background-color: var(--color-primary);
+    opacity: 0.30;
+}
+
+.modal-image {
+    width: 100%;
+    height: 100%;
+    min-height: 420px;
+    overflow: hidden;
+    position: relative;
+}
+
+.modal-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.modal-information {
+    height: 100%;
+    padding: 45px 35px;
+}
+
+.modal-information p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--color-secondary);
+    font-weight: 600;
+}
+
+.modal-locations {
+    color: var(--color-accent);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.modal-list {
+    color: var(--color-secondary);
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+.highlight {
+    margin-bottom: 16px;
+}
+
+.btn-close {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    z-index: 5;
+    background-color: white;
+    border-radius: 50%;
+    padding: 10px;
+    opacity: 1;
+}
+
+.btn-modal {
+    background-color: var(--color-primary);
+}
+
 /* Packages section */
 .packages-section {
     margin: 0 auto;
@@ -576,8 +673,128 @@ h2 {
     background-color: var(--color-primary);
 }
 
-/* Booking */
+/* Modal packages */
+.date-item {
+    border-radius: 16px;
+    border: 4px solid var(--color-accent);
+    padding: 10px 80px 10px 20px;
+    color: var(--color-primary);
+    font-size: 20px;
+    margin-right: 20px;
+    margin-bottom: 24px;
+    font-weight: 600;
+}
 
+.date-item i {
+    font-size: 24px;
+}
+
+.packagesList h5 {
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+.packages-list {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+/* Booking */
+.bookingKiri {
+  background: linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary) 100%);
+  color: var(--color-text-primary);
+  padding: 40px 32px;
+}
+
+
+.booking-brand {
+  color: var(--color-accent);
+  font-weight: 800;
+  font-size: 18px;
+  margin-bottom: 36px;
+}
+
+
+.bookingTitle {
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 12px;
+  color: var(--color-text-primary);
+}
+
+
+.bookingDesc {
+  color: var(--color-text-secondary);
+  margin-bottom: 32px;
+}
+
+
+.bookingFasilitas {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.bookingKanan {
+    padding: 40px 36px;
+}
+
+
+.bookingFasilitas li {
+  padding: 10px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 16px;
+}
+
+
+.bookingFasilitas i {
+  color: var(--color-accent);
+  margin-right: 10px;
+}
+
+.badge-status {
+    background-color: #e3f3ea;
+    color: #1c7a47;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.ringkasan {
+    background-color: #f6f1e4;
+    border-left: 4px solid var(--color-accent);
+    padding: 16px;
+    border-radius: 10px;
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+.table-invoice td {
+    padding: 12px 0;
+    border-color: var(--color-primary);
+    color: var(--color-secondary);
+}
+
+.table-invoice td:last-child {
+    font-weight: 500;
+    color: #1e1d2a;
+}
+
+.kotak-total {
+    background-color: var(--color-primary);
+    color: var(--color-text-primary);
+    padding: 16px 20px;
+    border-radius: 16px;
+    margin-bottom: 16px;
+}
+
+.kotak-total strong {
+    font-size: 24px;
+    color: var(--color-accent);
+}
 
 /* Contact section */
 .contact-section {
@@ -607,11 +824,99 @@ h2 {
 
 .contact-value-kiri {
     background: linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary) 100%);
-    padding: 140px 32px;
+    padding: 40px 32px;
     height: 100%;
     width: 100%;
 }
 
+.contact-item {
+    gap: 32px;
+    padding: 32px 40px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.contact-icon {
+    font-size: 36px;
+    color: var(--color-accent);
+}
+
+.contact-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    line-height: 1.5;
+}
+
+.contact-desc {
+    font-size: 18px;
+}
+
+/* contact section : form */
+.contact-value-kanan {
+    padding: 40px 32px;
+}
+
+.sub {
+    color: var(--color-primary);
+    font-weight: 500;
+}
+
+.form-label {
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+.form-control {
+    padding: 11px 14px;
+    border-radius: 16px;
+    border: 1px solid var(--color-secondary);
+}
+
+.form-control:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 4px rgba(16, 36, 58, 0.55);
+    background-color: white;
+}
+
+.form-select {
+    padding: 11px 14px;
+    border-radius: 16px;
+    border: 1px solid var(--color-secondary);
+}
+
+.form-select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 4px rgba(16, 36, 58, 0.55);
+    background-color: white;
+}
+
+.button-submit {
+    background-color: var(--color-primary);
+    color: var(--color-text-primary);
+    font-weight: 600;
+}
+
+/* Footer */
+footer {
+    background-color: var(--color-primary);
+}
+
+.footer-section {
+    margin: 0 auto;
+    max-width: 1800px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 48px 0;
+}
+
+
+.foot-in-in {
+    line-height: 3;
+}
+
+.CopyRight {
+    padding: 24px;
+}
 
 /* Button destinations */
 

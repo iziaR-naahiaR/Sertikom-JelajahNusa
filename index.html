@@ -20,6 +20,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   </head>
   <body>
+    <!-- Navbar + Hero -->
     <div class="container-site">
         <!-- NavBar -->
             <nav class="navbar navbar-expand-lg bg-body-tertiary">
@@ -38,19 +39,19 @@
                         <ul class="navbar-nav ms-auto">
                             <!-- Menu -->
                             <li class="nav-item">
-                                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                                <a class="nav-link" aria-current="page" href="#Hero">Home</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#">About</a>
+                                <a class="nav-link" href="#About">About</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#">Destinations</a>
+                                <a class="nav-link" href="#Destination">Destinations</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#">Packages</a>
+                                <a class="nav-link" href="#Packages">Packages</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#">Contact</a>
+                                <a class="nav-link" href="#Contact">Contact</a>
                             </li>
                             <li class="nav-item">
                                 <!-- Button -->
@@ -68,7 +69,7 @@
             <div class="hero-bg-layer layer-second"></div>
             
             <!-- Hero -->
-            <div class="hero-content">
+            <div class="hero-content" id="Hero">
                 <div class="row hero-row align-items-start">
                     <div class="col-12 col-md-12 col-lg-6 d-flex justify-content-center flex-column">
                         <div class="hero-content-text">
@@ -175,55 +176,75 @@
         </main>
     </div>
 
-    <div class="about">
+    <!-- About -->
+    <div class="about" id="About">
         <!-- About section -->
         <div class="about-wrapper d-flex justify-content-center">
             <div class="container-fluid">
                     <div class="row">
-                    <div class="col-12 col-md-12 col-lg-6 d-flex align-items-center justify-content-center flex-column bagian-kiri">
-                        <h2>
-                            About Us.
-                        </h2>
+                        <h2 class="head-about">About Us.</h2>
+                    <div class="col-12 col-md-12 col-lg-6 d-flex justify-content-center flex-column bagian-kiri">   
                         <div class="about-pic">
                             <img src="Assets/images/Hero.jpg" alt="about" class="col-img rounded-5">
                         </div>
                     </div>
                     <div class="col-12 col-md-12 col-lg-6 d-flex justify-content-center flex-column bagian-kanan">
-                        <div class="baground-kanan rounded-5">
+                        <div class="background-kanan rounded-5">
                             <h2>Your Journey, Our Passion</h2>
                             <p>
                                 JelajahNusa hadir untuk membantu wisatawan menjelajahi keindahan Indonesia melalui perjalanan yang nyaman,
                                 terencana, dan berkesan. Kami percaya setiap perjalanan memiliki cerita yang layak dikenang.
                             </p>
                             <div class="row g-2">
-                                <div class="about-card d-flex align-items-center">
+                                <div class="about-card d-flex">
                                     <div class="about-item d-flex">
                                             <i class="fa-solid fa-boxes-packing"></i>
                                         
-                                        <h6 class="desc">
-                                            Paket perjalanan terkurasi
-                                        </h6>
+                                        <div class="desc">
+                                            <h6>
+                                                Paket perjalanan terkurasi
+                                            </h6>
+                                            <p>
+                                                Rute dan destinasi pilihan yang dirancang khusus untuk pengalaman liburan terbaik dan praktis.
+                                            </p>
+                                        </div>
+                                        
                                     </div>
                                     <div class="about-item d-flex">
                 
                                             <i class="fa-solid fa-person-arrow-up-from-line"></i>
-                                        <h6 class="desc">
-                                            Pemandu berpengalaman
-                                        </h6>
+                                        <div class="desc">
+                                            <h6>
+                                                Pemandu Berpengalaman
+                                            </h6>
+                                            <p>
+                                                Ditemani pemandu lokal profesional yang ramah, berwawasan luas, dan mengutamakan keamanan Anda.
+                                            </p>
+                                        </div>
                                     </div>
                                     <div class="about-item d-flex">
                 
                                             <i class="fa-solid fa-money-bill-wave"></i>
-                                        <h6 class="desc">
-                                            Harga transparan
-                                        </h6>
+                                        <div class="desc">
+                                            <h6>
+                                                Harga Transparan
+                                            </h6>
+                                            <p>
+                                                Rincian biaya jelas sejak awal tanpa ada biaya tambahan atau potongan tersembunyi.
+                                            </p>
+                                        </div>
                                     </div>
                                     <div class="about-item d-flex">
                 
                                             <i class="fa-solid fa-hand-holding-hand"></i>
-                                        <h6 class="desc">
-                                            Dukungan pelanggan
-                                        </h6>
+                                        <div class="desc">
+                                            <h6>
+                                                Dukungan Pelanggan
+                                            </h6>
+                                            <p>
+                                                Layanan bantuan responsif yang siap mendampingi sebelum, selama, hingga setelah perjalanan Anda.
+                                            </p>
+                                        </div>
                                     </div>
                                 </div>
                             </div>  
@@ -239,7 +260,7 @@
     </div>
 
     <!-- Destination -->
-    <section class="destination-section justify-content-center align-items-center">
+    <section class="destination-section justify-content-center align-items-center" id="Destination">
         <div class="container-fluid">
 
             <!-- Section Heading -->
@@ -278,10 +299,12 @@
                                 </div>
 
                                 <h4>Bali</h4>
-                                <p>Nusa Tenggara Islands, Indonesian</p>
+                                <p>Bali, Indonesian</p>
 
                                 <div class=" destination-button">
-                                    <a class="btn btn-primary" href="#" role="button">View Details</a>
+                                    <button type="button" class="btn btn-primary destination-trigger" data-bs-toggle="modal" data-bs-target="#modalDestination" data-index="0">
+                                        View Details
+                                    </button>
                                 </div>
                             </div>
                         </div>
@@ -301,7 +324,9 @@
                                 <p>West Papua, Indonesian</p>
 
                                 <div class=" destination-button">
-                                    <a class="btn btn-primary" href="#" role="button">View Details</a>
+                                    <button type="button" class="btn btn-primary destination-trigger" data-bs-toggle="modal" data-bs-target="#modalDestination" data-index="1">
+                                        View Details
+                                    </button>
                                 </div>
                             </div>
                         </div>
@@ -321,7 +346,9 @@
                                 <p>East Java, Indonesian</p>
 
                                 <div class=" destination-button">
-                                    <a class="btn btn-primary" href="#" role="button">View Details</a>
+                                    <button type="button" class="btn btn-primary destination-trigger" data-bs-toggle="modal" data-bs-target="#modalDestination" data-index="2">
+                                        View Details
+                                    </button>
                                 </div>
                             </div>
                         </div>
@@ -341,7 +368,9 @@
                                 <p>East Nusa Tenggara, Indonesian</p>
 
                                 <div class="destination-button">
-                                    <a class="btn btn-primary" href="#" role="button">View Details</a>
+                                    <button type="button" class="btn btn-primary destination-trigger" data-bs-toggle="modal" data-bs-target="#modalDestination" data-index="3">
+                                        View Details
+                                    </button>
                                 </div>
                             </div>
                         </div>
@@ -349,11 +378,44 @@
                 </div>
 
             </div>
+            
         </div>
     </section>
 
+    <!-- Modal destination -->
+    <div class="modal fade modal-destination" id="modalDestination" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xxl">
+            <div class="modal-content">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="row">
+                    <div class="col-12 col-md-6 col-lg-6">
+                        <div class="modal-image">
+                            <img id="modalPic" src="" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-6">
+                        <div class="modal-information d-flex flex-column justify-content-center">
+                            <span class="modal-locations" id="modalLocations">
+                                
+                            </span>
+                            <h2 id="modalTitle">
+                                
+                            </h2>
+                            <p id="modalDesc">
+                                
+                            </p>
+                            <ul class="modal-list" id="modalList">
+                                
+                            </ul>
+                        </div>
+                    </div>
+                </div>  
+            </div>
+        </div>
+    </div>
+
     <!-- Packages -->
-    <section class="packages-section justify-content-center align-items-center">
+    <section class="packages-section justify-content-center align-items-center" id="Packages">
         <div class="container-fluid">
             <div class="packages-heading">
                 <h2>Packages</h2>
@@ -377,7 +439,7 @@
                                 2.450.000
                             </p>
                             <div class="packages-button">
-                                <a class="btn-packages btn btn-primary" href="#" role="button">View Packages</a>
+                                <button type="button" class="btn-packages btn btn-primary packages-trigger" data-bs-toggle="modal" data-bs-target="#modalPackages" packages-index="0">View Packages</button>
                             </div>
                         </div>
                     </div> 
@@ -396,7 +458,7 @@
                                 5.750.000
                             </p>
                             <div class="packages-button">
-                                <a class="btn-packages btn btn-primary" href="#" role="button">View Packages</a>
+                                <button type="button" class="btn-packages btn btn-primary packages-trigger" data-bs-toggle="modal" data-bs-target="#modalPackages" packages-index="1">View Packages</button>
                             </div>
                         </div>
                     </div>
@@ -415,7 +477,7 @@
                                 1.350.000
                             </p>
                             <div class="packages-button">
-                                <a class="btn-packages btn btn-primary" href="#" role="button">View Packages</a>
+                                <button type="button" class="btn-packages btn btn-primary packages-trigger" data-bs-toggle="modal" data-bs-target="#modalPackages" packages-index="2">View Packages</button>
                             </div>
                         </div>
                     </div>
@@ -434,7 +496,7 @@
                                 3.950.000
                             </p>
                             <div class="packages-button">
-                                <a class="btn-packages btn btn-primary" href="#" role="button">View Packages</a>
+                                <button type="button" class="btn-packages btn btn-primary packages-trigger" data-bs-toggle="modal" data-bs-target="#modalPackages" packages-index="3">View Packages</button>
                             </div>
                         </div>
                     </div>
@@ -446,13 +508,214 @@
                 <h2>Choose Your Next adventure</h2>
             </div>
             <div class="packages-button d-flex align-items-center justify-content-center">
-                <a class="btn-packages btn btn-primary" href="#" role="button">Book Your Trip <i class="fa-solid fa-arrow-right-long"></i></a>
+                <button type="button" class="btn-packages btn btn-primary packages-trigger" data-bs-toggle="modal" data-bs-target="#modalBooking" packages-index="0">Book Your Trip <i class="fa-solid fa-arrow-right-long"></i></button>
             </div>
         </div>
     </section>
 
+    <!-- Modal packages -->
+     <div class="modal fade modal-packages" id="modalPackages" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xxl">
+            <div class="modal-content">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="row">
+                    <div class="col-12 col-md-6 col-lg-6">
+                        <div class="modal-image">
+                            <img id="packagesModalPic" src="" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-6">
+                        <div class="modal-information d-flex flex-column justify-content-center">
+                            <span class="modal-locations" id="packagesModalLocations">
+
+                            </span>
+                            <h2 id="packagesModalTitle">
+                                
+                            </h2>
+                            <div class="date-price d-flex">
+                                <div class="date-item">
+                                    <div class="date-title">
+                                        Duration
+                                    </div>
+                                    <i class="fa-solid fa-calendar"></i>
+                                    <span class="date" id="datePackages">
+                                        
+                                    </span>
+                                </div>
+                                <div class="date-item">
+                                    <div class="date-title">
+                                        Person
+                                    </div>
+                                    <i class="fa-solid fa-money-bill-wave"></i>
+                                    <span class="price" id="pricePackages">
+                                        
+                                    </span>
+                                </div>
+                            </div>
+                            <p id="descPackages">
+                                
+                            </p>
+                            <div class="packagesList">
+                                <h5>
+                                    Pelayanan Termasuk :
+                                </h5>
+                                <ul class="packages-list" id="packagesList">
+
+                                </ul>
+                            </div>
+                            <div class="packagesList">
+                                <h5>
+                                    Fasilitas :
+                                </h5>
+                                <ul class="packages-list" id="packagesList1">
+
+                                </ul>
+                            </div>
+                            <div class="packagesList">
+                                <h5>
+                                    Sorotan Rencana Perjalanan :
+                                </h5>
+                                <ul class="packages-list" id="packagesList2">
+                                    
+                                </ul>
+                            </div>
+                            <div class="packages-button">
+                                <button type="button" class="btn-packages btn btn-primary booking-trigger" data-bs-toggle="modal" data-bs-target="#modalBooking" booking-index="0">Booking Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>  
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking -->
+    <div class="modal fade modal-packages" id="modalBooking" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xxl">
+            <div class="modal-content">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="kartu-utama row g-0">
+
+
+                    <!-- kiri-->
+                    <aside class="col-12 col-md-12 col-lg-5 bookingKiri">
+                        <p class="booking-brand">
+                            JelajahNusa
+                        </p>
+                        <h2 class="bookingTitle">
+                            Liburan seru ke destinasi favorit Indonesia.
+                        </h2>
+                        <p class="bookingDesc">
+                            Pilih paket, isi data, dan pesananmu langsung tercatat.
+                        </p>
+
+
+                        <ul class="bookingFasilitas">
+                            <li>
+                                <i class="bi bi-geo-alt"></i> Bali, Raja Ampat, Bromo, Labuan Bajo
+                            </li>
+                            <li>
+                                <i class="bi bi-people"></i> Pemandu wisata berpengalaman
+                            </li>
+                            <li>
+                                <i class="bi bi-camera"></i> Spot foto terbaik di setiap destinasi
+                            </li>
+                            <li>
+                                <i class="bi bi-wallet2"></i> Harga jelas, tanpa biaya tersembunyi
+                            </li>
+                        </ul>
+                    </aside>
+
+
+                    <!-- Kanan -->
+                     <!-- Bagian 1 -->
+                    <div class="col-12 col-md-12 col-lg-7 bookingKanan">
+                        <section id="bagianForm">
+                            <h2 class="judul-bagian">Data pemesan</h2>
+                            <p class="sub">Lengkapi data berikut untuk memesan paket wisata.</p>
+
+
+                            <form id="formBooking" novalidate>
+                                <div class="mb-3">
+                                    <label for="nama" class="form-label">Nama pemesan</label>
+                                    <input type="text" id="nama" class="form-control" placeholder="Contoh: Budiono Siregar" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="paket" class="form-label">Pilihan paket</label>
+                                    <select id="paket" class="form-select">
+                                        <option value="">-- Pilih packages --</option>
+                                        <option value="Bali Escape">Bali Escape - 3 Hari 2 Malam - Rp 2.450.000</option>
+                                        <option value="Raja Ampat Discovery">Raja Ampat Discovery - 4 Hari 3 Malam - Rp 5.750.000</option>
+                                        <option value="Bromo Sunrise Trip">Bromo Sunrise Trip - 2 Hari 1 Malam - Rp 1.350.000</option>
+                                        <option value="Labuan Bajo Explorer">Labuan Bajo Explorer - 3 Hari 2 Malam - Rp 3.950.000</option>
+                                    </select>
+                                </div>
+
+
+                                <div class="row mb-3">
+                                    <div class="col-6">
+                                        <label for="jumlah" class="form-label">Jumlah orang</label>
+                                        <input type="number" id="jumlah" class="form-control" placeholder="Contoh: 2" min="1" max="20" required>
+                                    </div>
+                                    <div class="col-6">
+                                        <label for="berangkat" class="form-label">Tanggal berangkat</label>
+                                        <input type="date" id="berangkat" class="form-control" required>
+                                    </div>
+                                </div>
+
+                                <div id="pesanError" class="alert alert-danger d-none"></div>
+
+                                <button type="submit" class="btn-packages btn btn-primary w-100">Pesan Sekarang</button>
+                            </form>
+                        </section>
+
+                        <!-- Bagian 2 -->
+                        <section id="bagianInvoice" class="d-none">
+
+                            <div class="d-flex justify-content-between align-items-start mb-1">
+                                <h2 class="judul-bagian mb-0">Invoice Booking</h2>
+                                <span class="badge-status"><i class="bi bi-check-circle-fill"></i> Terkonfirmasi</span>
+                            </div>
+                            <p class="sub">Terima kasih, pesananmu sudah kami catat.</p>
+
+                            <div class="ringkasan">
+                                Atas nama <strong id="outNama"></strong> sudah booking
+                                paket <strong id="outPaket"></strong>,
+                                berangkat tanggal <strong id="outBerangkat"></strong>
+                            </div>
+
+                            <table class="table tabel-invoice">
+                                <tbody>
+                                <tr>
+                                    <td>Durasi</td>
+                                    <td class="text-end" id="outDurasi"></td>
+                                </tr>
+                                <tr>
+                                    <td>Jumlah peserta</td>
+                                    <td class="text-end" id="outPeserta"></td>
+                                </tr>
+                                <tr>
+                                    <td>Harga per orang</td>
+                                    <td class="text-end" id="outHarga"></td>
+                                </tr>
+                                </tbody>
+                            </table>
+
+
+                            <div class="kotak-total d-flex justify-content-between align-items-center">
+                                <span>Total bayar</span>
+                                <strong id="outTotal"></strong>
+                            </div>
+                            <button type="button" id="tombolKembali" class="btn-packages btn btn-primary w-100">Booking Lagi</button>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
     <!-- Contact -->
-    <section class="contact-section justify-content-center align-items-center">
+    <section class="contact-section justify-content-center align-items-center" id="Contact">
         <div class="container-fluid">
             <div class="contact-heading">
                 <h2>Contact</h2>
@@ -460,62 +723,62 @@
             <div class="contact-card row">
                 <aside class="col-12 col-md-12 col-lg-6">
                     <div class="contact-value-kiri">
-                        <div class="contact-item">
+                        <div class="contact-item d-flex">
                             <span class="contact-icon">
                                 <i class="fa-solid fa-envelope"></i>
                             </span>
                             <div class="contact-text">
                                 <div class="contact-title">
-                                    Email Resmi
+                                    Email
                                 </div>
                                 <div class="contact-desc">
-                                    support@wellora.id
+                                    hello@jelajahnusa.id
                                 </div>
                             </div>
                         </div>
-                        <div class="contact-item">
+                        <div class="contact-item d-flex">
                             <span class="contact-icon">
                                 <i class="fa-solid fa-phone"></i>
                             </span>
                             <div class="contact-text">
                                 <div class="contact-title">
-                                    Telepon / Whatsapp
+                                    Telepon
                                 </div>
                                 <div class="contact-desc">
-                                    +62 812-3456-7890
+                                    (0251) 8376 224
                                 </div>
                             </div>
                         </div>
-                        <div class="contact-item">
+                        <div class="contact-item d-flex">
                             <span class="contact-icon">
                                 <i class="fa-solid fa-location-dot"></i>
                             </span>
                             <div class="contact-text">
                                 <div class="contact-title">
-                                    Alamat Kantor
+                                    Alamat
                                 </div>
                                 <div class="contact-desc">
-                                    Gedung Wellora Health Center, Jakarta <br> Selatan, Indonesia
+                                    Jl. Poras No. 7 Bogor 
                                 </div>
                             </div>
                         </div>
-                        <div class="contact-item">
+                        <div class="contact-item d-flex">
                             <span class="contact-icon">
-                                <i class="fa-solid fa-clock"></i>
+                                <i class="fa-brands fa-instagram"></i>
                             </span>
                             <div class="contact-text">
                                 <div class="contact-title">
-                                    Jam Layanan
+                                    Instagram
                                 </div>
                                 <div class="contact-desc">
-                                    Senin - Jumat, 08.00 - 17.00 WIB
+                                    @jelajahnusa
                                 </div>
                             </div>
                         </div>
                     </div>
                 </aside>
                 <div class="col-12 col-md-12 col-lg-6">
-                    <section id="bagianForm">
+                    <div class="contact-value-kanan">
                         <h2 class="judul-bagian">Lest Plan Your Next Trip</h2>
                         <p class="sub">Punya pertanyaan atau ingin merencanakan liburan? Hubungi tim JelajahNusa melalui informasi berikut.</p>
 
@@ -539,21 +802,94 @@
 
                             <div class="mb-3">
                             <label for="pesan" class="form-label">Pesan Anda</label>
-                            <textarea class="form-control" rows="4" placeholder="Pertanyaan seputar destinasi" required></textarea>
+                            <textarea class="form-control" rows="4" placeholder="Tuliskan atau pertanyaan anda disini..." required></textarea>
                             </div>
 
                             <div id="pesanSuccess" class="alert alert-success d-none"></div>
+                            <div id="pesanError" class="alert alert-danger d-none"></div>
 
 
-                            <button type="submit" class="btn btn-villa w-100">Kirim Pesan</button>
+                            <button type="submit" class="button-submit btn btn-villa w-100">Kirim Pesan</button>
                         </form>
-                    </section>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    
+    <!-- Footer -->
+    <footer>
+        <div class="container-fluid">
+            <div class="footer-section row d-flex justify-content-center">
+                <div class="col-12 col-md-6 col-lg-3">
+                    <a class="navbar-brand" href="#">
+                        JelajahNusa
+                    </a>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                        <div class="foot-in-in">
+                            <div class="foot-title">
+                                Tautan
+                            </div>
+                            <div class="nav-item">
+                                <a class="nav-link" href="#">Home</a>
+                            </div>
+                            <div class="nav-item">
+                                <a class="nav-link" href="#">About</a>
+                            </div>
+                            <div class="nav-item">
+                                <a class="nav-link" href="#">Destination</a>
+                            </div>
+                            <div class="nav-item">
+                                <a class="nav-link" href="#">Packages</a>
+                            </div>
+                            <div class="nav-item">
+                                <a class="nav-link" href="#">Contact</a>
+                            </div>
+                        </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                        <div class="foot-in-in">
+                            <div class="foot-title">
+                                Hubungi Kami
+                            </div>
+                            <div class="foot-desc">
+                                <i class="fa-regular fa-envelope"></i>
+                                <span>hello@jelajahnusa.id</span>
+                            </div>
+                            <div class="foot-desc">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <span>Jl. Poras No. 7 Bogor</span>
+                            </div>
+                        </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                        <div class="foot-in-in">
+                            <div class="foot-title">
+                                Media Sosial
+                            </div>
+                            <div class="foot-desc">
+                                <i class="fa-brands fa-instagram"></i>
+                                <span>Instagram</span>
+                            </div>
+                            <div class="foot-desc">
+                                <i class="fa-brands fa-facebook-f"></i>
+                                <span>Facebook</span>
+                            </div>
+                            <div class="foot-desc">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                                <span>LinkedIn</span>
+                            </div>
+                        </div>
+                </div>
+                
+            </div>
+            <div class="CopyRight d-flex justify-content-center flex-column align-items-center">
+                    © 2026 NusaProperty. Hak Cipta Dilindungi.
+            </div>
+        </div>
+    </footer> 
+
     
     <!-- Bootstrap -->
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
