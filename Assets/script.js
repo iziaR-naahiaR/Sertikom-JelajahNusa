@@ -464,3 +464,56 @@ tombolKembali.addEventListener("click", function(){
     bagianForm.classList.remove("d-none");
     inputNama.focus();
 });
+
+// Scroll muncul dan menghilang saat keatas atau kebawah
+const scrollRevealSections = document.querySelectorAll('.about, .destination-section, .packages-section, .contact-section, footer');
+
+if ('IntersectionObserver' in window) {
+    const scrollRevealObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+            } else {
+                entry.target.classList.remove('is-visible');
+            }
+        });
+    }, {
+        threshold: 0.08,
+        rootMargin: '0px 0px -40px 0px'
+    });
+
+    scrollRevealSections.forEach(function (section) {
+        section.classList.add('scroll-reveal');
+        scrollRevealObserver.observe(section);
+    });
+
+    document.documentElement.classList.add('js-scroll-reveal');
+} else {
+    scrollRevealSections.forEach(function (section) {
+        section.classList.add('is-visible');
+    });
+}
+
+document.querySelectorAll('.modal').forEach(function (modal) {
+    modal.addEventListener('show.bs.modal', function () {
+        modal.querySelectorAll('.modal-content > .row, .modal-information').forEach(function (scrollArea) {
+            scrollArea.scrollTop = 0;
+        });
+    });
+});
+
+const bookingModalElement = document.getElementById('modalBooking');
+
+document.querySelectorAll('.booking-trigger').forEach(function (trigger) {
+    trigger.addEventListener('click', function () {
+        const packageModal = trigger.closest('.modal');
+        trigger.disabled = true;
+
+        packageModal.addEventListener('hidden.bs.modal', function () {
+            trigger.disabled = false;
+            bootstrap.Modal.getOrCreateInstance(bookingModalElement).show(trigger);
+        }, { once: true });
+
+        bootstrap.Modal.getOrCreateInstance(packageModal).hide();
+    });
+});
