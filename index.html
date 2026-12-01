@@ -23,10 +23,10 @@
     <!-- Navbar + Hero -->
     <div class="container-site">
         <!-- NavBar -->
-            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
                 <div class="container-fluid d-flex justify-content-between">
                     <!-- Icon-name -->
-                    <a class="navbar-brand" href="#">
+                    <a class="navbar-brand d-flex align-items-center" href="#">
                         <span>
                             <img src="Assets/images/Logo Pin Wisata Indonesia.png" alt="icon JelajahNusa" width="90" height="70">
                         </span>
@@ -56,7 +56,7 @@
                             <li class="nav-item">
                                 <!-- Button -->
                                 <div class="nav-button">
-                                    <a class="nav-link" href="#">Booking Now  <i class="fa-solid fa-paper-plane"></i></a>
+                                    <button type="button" class="nav-link packages-trigger" data-bs-toggle="modal" data-bs-target="#modalBooking" packages-index="0">Booking Now  <i class="fa-solid fa-paper-plane"></i></button>
                                 </div>
                             </li>
                         </ul>
@@ -71,7 +71,7 @@
             <!-- Hero -->
             <div class="hero-content" id="Hero">
                 <div class="row hero-row align-items-start">
-                    <div class="col-12 col-md-12 col-lg-6 d-flex justify-content-center flex-column">
+                    <div class="col-12 col-md-12 col-lg-6 d-flex justify-content-center flex-column hero-desc">
                         <div class="hero-content-text">
                             <h1 class="hero-title">
                                 Jelajahi Keindahan Indonesia<br> <span>Bersama <span class="title-1">Jelajah<span class="title-2">Nusa</span></span>
@@ -90,8 +90,8 @@
                                     
                                 </p>
                                 <div class="button-hero">
-                                    <a class="btn btn-primary" href="#" role="button">Explore <i class="fa-solid fa-arrow-right"></i></a>
-                                    <a class="btn btn-primary" href="#" role="button">Packages <i class="fa-solid fa-arrow-right"></i></a>
+                                    <a class="btn btn-primary" href="#Destination" role="button">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                                    <a class="btn btn-primary" href="#Packages" role="button">Packages <i class="fa-solid fa-arrow-right"></i></a>
                                 </div>
                                 
                             </div>
@@ -269,7 +269,7 @@
                 <p>Temukan destinasi wisata terbaik di Indonesia.</p>
             </div>
             <div class="row">
-                <div class="col-lg-5">
+                <div class="col-lg-5 destination-pic">
                     <div class="featured-destination">
                         <div class="featured-image">
                             <img src="Assets/images/Hero.jpg" alt="feature">
@@ -279,7 +279,7 @@
                             Explore Popular Destinations
                         </h3>
                         <p>
-                            Discover Breathtaking Locations handpicked just for your next adventure
+                            Discover Breathtaking Locations handpicked just for your <br> next adventure
                         </p>  
                         </div>
                     </div>
@@ -404,6 +404,9 @@
                             <p id="modalDesc">
                                 
                             </p>
+                            <h5 class="Keunggulan-destination">
+                                Keunggulan Utama :
+                            </h5>
                             <ul class="modal-list" id="modalList">
                                 
                             </ul>
@@ -504,7 +507,7 @@
             </div> 
             
             <!-- Booking -->
-            <div class="packages-heading">
+            <div class="packages-heading" id="Booking">
                 <h2>Choose Your Next adventure</h2>
             </div>
             <div class="packages-button d-flex align-items-center justify-content-center">
@@ -782,31 +785,31 @@
                         <h2 class="judul-bagian">Lest Plan Your Next Trip</h2>
                         <p class="sub">Punya pertanyaan atau ingin merencanakan liburan? Hubungi tim JelajahNusa melalui informasi berikut.</p>
 
-                        <form novalidate>
+                        <form novalidate id="Contactform">
 
 
                             <div class="mb-3">
                             <label for="nama" class="form-label">Nama Lengkap</label>
-                            <input type="text" class="form-control" placeholder="Masukkan nama anda" required>
+                            <input type="text" id="namaContact" class="form-control" placeholder="Masukkan nama anda" required>
                             </div>
 
                             <div class="mb-3">
                             <label for="email" class="form-label">Alamat Email</label>
-                            <input type="text" class="form-control" placeholder="email@gmail.com" required>
+                            <input type="text" id="emailContact" class="form-control" placeholder="email@gmail.com" required>
                             </div>
 
                             <div class="mb-3">
                             <label for="subjek" class="form-label">Subjek Pesan</label>
-                            <input type="text" class="form-control" placeholder="Pertanyaan seputar destinasi" required>
+                            <input type="text" id="subjekContact" class="form-control" placeholder="Pertanyaan seputar destinasi" required>
                             </div>
 
                             <div class="mb-3">
                             <label for="pesan" class="form-label">Pesan Anda</label>
-                            <textarea class="form-control" rows="4" placeholder="Tuliskan atau pertanyaan anda disini..." required></textarea>
+                            <textarea class="form-control" id="pesanContact" rows="4" placeholder="Tuliskan atau pertanyaan anda disini..." required></textarea>
                             </div>
 
-                            <div id="pesanSuccess" class="alert alert-success d-none"></div>
-                            <div id="pesanError" class="alert alert-danger d-none"></div>
+                            <div id="contactSuccess" class="alert alert-success d-none"></div>
+                            <div id="contactError" class="alert alert-danger d-none"></div>
 
 
                             <button type="submit" class="button-submit btn btn-villa w-100">Kirim Pesan</button>

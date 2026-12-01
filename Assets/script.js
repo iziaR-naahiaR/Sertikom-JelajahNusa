@@ -2,12 +2,26 @@
 window.addEventListener('scroll', function() {
     const navbar = document.querySelector('.navbar');
 
+    if (!navbar) return;
+
     if (window.scrollY > 50) {
         navbar.classList.add('navbar-scrolled');
     } else {
         navbar.classList.remove('navbar-scrolled');
     }
 });
+
+const navbarCollapse = document.getElementById('navbarNav');
+
+if (navbarCollapse) {
+    navbarCollapse.addEventListener('click', function(event) {
+        const link = event.target.closest('a.nav-link');
+
+        if (link && window.matchMedia('(max-width: 991.98px)').matches) {
+            bootstrap.Collapse.getOrCreateInstance(navbarCollapse, { toggle: false }).hide();
+        }
+    });
+}
 
 
 
@@ -463,6 +477,68 @@ tombolKembali.addEventListener("click", function(){
     bagianInvoice.classList.add("d-none");
     bagianForm.classList.remove("d-none");
     inputNama.focus();
+});
+
+// Contact section
+const formContact = document.getElementById('Contactform');
+const contactError = document.getElementById('contactError');
+const contactSuccess = document.getElementById('contactSuccess');
+
+
+const contactNama = document.getElementById('namaContact');
+const contactEmail = document.getElementById('emailContact');
+const contactSubjek = document.getElementById('subjekContact');
+const contactPesan = document.getElementById('pesanContact');
+
+formContact.addEventListener("input", function() {
+    contactError.classList.add("d-none");
+    contactSuccess.classList.add("d-none");
+    contactError.replaceChildren();
+    contactSuccess.textContent = "";
+});
+
+formContact.addEventListener("submit", function(event) {
+    event.preventDefault();
+    const errorContact = [];
+
+    const conNama = contactNama.value;
+    const conEmail = contactEmail.value;
+    const conSubjek = contactSubjek.value;
+    const conPesan = contactPesan.value;
+
+    if(conNama ==="") {
+        errorContact.push("Nama Pemesan Wajib Diisi  !")
+    }
+
+    if(conEmail ==="") {
+        errorContact.push("Alamat email tidak boleh kosong  !")
+    }
+
+    if(conSubjek ==="") {
+        errorContact.push("Subjek Pesan Wajib Diisi  !")
+    }
+
+    if (conPesan) {
+        errorContact.push("Isi pesan wajib diisi !");
+    }
+
+    if (errorContact.length > 0) {
+        const errorList = document.createElement("ul");
+        errorList.className = "mb-0";
+        errorContact.forEach(function(message) {
+            const item = document.createElement("li");
+            item.textContent = message;
+            errorList.append(item);
+        });
+        contactError.replaceChildren(errorList);
+        contactError.setAttribute("role", "alert");
+        contactError.classList.remove("d-none");
+        return;
+    }
+
+    contactSuccess.textContent = "Pesan berhasil divalidasi. Namun, formulir ini belum terhubung ke layanan pengiriman.";
+    contactSuccess.setAttribute("role", "status");
+    contactSuccess.classList.remove("d-none");
 });
 
 // Scroll muncul dan menghilang saat keatas atau kebawah

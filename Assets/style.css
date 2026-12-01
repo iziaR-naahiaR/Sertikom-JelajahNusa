@@ -39,23 +39,24 @@ p {
     top: 16px;
     left: 50%;
     width: 100%;
+    max-width: 1800px;
     z-index: 1000;
-    background: transparent !important;
-    padding: 3px 6px;
-    border-radius: 50px;
+    background: rgba(16, 36, 58, 0.94) !important;
+    padding: 6px 12px;
+    border-radius: 18px;
     transition: all 0.3s ease;
     margin-top: 0;
     transform: translateX(-50%);
-    min-height: 86px;
+    min-height: 64px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
 }
 
 .navbar.navbar-scrolled {
-    width: 90%;
+    width: 95%;
     max-width: 1200px;
     padding: 3px 10px;
-    background: rgba(245, 247, 250, 0.15);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
+    background-color: var(--color-primary) !important;
     color: var(--color-primary);
 }
 
@@ -74,14 +75,39 @@ p {
 }
 
 .navbar-brand {
+    gap: 8px;
+    margin-right: 8px;
     font-weight: 700;
     font-size: 24px;
 }
 
+.navbar-brand img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.navbar-nav {
+    gap: 8px;
+}
+
+.navbar-toggler {
+    border-color: rgba(245, 247, 250, 0.65);
+    padding: 4px 8px;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
 .nav-button {
-    background-color: var(--color-primary);
+    background-color: var(--color-accent);
     padding: 1px 4px;
     border-radius: 16px;
+}
+
+.nav-button:hover {
+    background-color: var(--color-primary);
 }
 
 /* Hero */
@@ -167,12 +193,12 @@ h1 {
 .hero-content-destination {
     margin-top: 100px;
     max-width: 800px;
-    margin-left: 100px;
+    margin-left: 60px;
 }
 
 .hero-content-text {
     max-width: 800px;
-    margin-left: 100px;
+    margin-left: 60px;
 }
 
 /* button hero */
@@ -607,7 +633,7 @@ h2 {
 @media (min-width: 992px) {
     .modal-destination .modal-content > .row,
     #modalPackages.modal-packages .modal-content > .row {
-        height: 90vh;
+        height: 85vh;
         max-height: 760px;
         overflow: hidden;
     }
@@ -629,6 +655,11 @@ h2 {
         overflow-y: auto;
         justify-content: flex-start !important;
     }
+}
+
+h5 {
+    color: var(--color-primary);
+    font-weight: 600;
 }
 
 .modal-information p {
@@ -986,6 +1017,26 @@ footer {
 /* Responsive */
 @media (max-width: 991.98px) {
 
+    .hero-desc {
+        margin-left: 10px;
+    }
+
+    .hero-title {
+        font-size: 30px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .bagian-kanan {
+        align-items: center;
+    }
+
+    .destination-pic {
+        margin-bottom: 20px;
+    }
+
     .hero-content-text {
         margin-left: 0;
     }
@@ -1085,31 +1136,15 @@ footer {
         transform: none;
         border-radius: 18px;
         background: rgba(16, 36, 58, 0.94) !important;
-        backdrop-filter: blur(12px);
-        -webkit-backdrop-filter: blur(12px);
     }
 
     .navbar-brand {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        margin-right: 8px;
         font-size: 18px;
     }
 
     .navbar-brand img {
         width: 44px;
         height: 44px;
-        object-fit: contain;
-    }
-
-    .navbar-toggler {
-        border-color: rgba(245, 247, 250, 0.65);
-        padding: 4px 8px;
-    }
-
-    .navbar-toggler-icon {
-        filter: invert(1);
     }
 
     .navbar-collapse {
@@ -1414,5 +1449,30 @@ footer {
         transform: none;
         width: 95%;
         margin: 24px auto;
+    }
+
+    .hero-content {
+        padding-top: 88px;
+    }
+
+    .hero-row {
+        margin-top: 36px;
+    }
+
+    .hero-content-text,
+    .hero-content-destination {
+        margin-left: 24px;
+    }
+
+    .hero-content-destination {
+        margin-top: 36px;
+    }
+
+    .hero-title {
+        font-size: 48px;
+    }
+
+    .destination-card img {
+        height: 400px;
     }
 }
