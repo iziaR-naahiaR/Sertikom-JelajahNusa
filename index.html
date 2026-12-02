@@ -97,7 +97,7 @@
                             </div>
                         </section>
                     </div>
-                    <div class="col-12 col-md-12 col-lg-6">
+                    <div class="col-12 col-md-12 col-lg-6 swiper-destination">
                         <div class="destination-slider">
                             <!-- swiper destinasi -->
                             <div class="swiper mySwiper">
@@ -188,7 +188,7 @@
                             <img src="Assets/images/Hero.jpg" alt="about" class="col-img rounded-5">
                         </div>
                     </div>
-                    <div class="col-12 col-md-12 col-lg-6 d-flex justify-content-center flex-column bagian-kanan">
+                    <div class="col-12 col-md-12 col-lg-6 d-flex align-items-center justify-content-center flex-column bagian-kanan">
                         <div class="background-kanan rounded-5">
                             <h2>Your Journey, Our Passion</h2>
                             <p>
@@ -299,7 +299,7 @@
                                 </div>
 
                                 <h4>Bali</h4>
-                                <p>Bali, Indonesian</p>
+                                <p><i class="fa-solid fa-location-dot"></i> Bali, Indonesian</p>
 
                                 <div class=" destination-button">
                                     <button type="button" class="btn btn-primary destination-trigger" data-bs-toggle="modal" data-bs-target="#modalDestination" data-index="0">
@@ -321,7 +321,7 @@
                                 </div>
 
                                 <h4>Raja Ampat</h4>
-                                <p>West Papua, Indonesian</p>
+                                <p><i class="fa-solid fa-location-dot"></i> West Papua, Indonesian</p>
 
                                 <div class=" destination-button">
                                     <button type="button" class="btn btn-primary destination-trigger" data-bs-toggle="modal" data-bs-target="#modalDestination" data-index="1">
@@ -343,7 +343,7 @@
                                 </div>
 
                                 <h4>Mount Bromo</h4>
-                                <p>East Java, Indonesian</p>
+                                <p><i class="fa-solid fa-location-dot"></i> East Java, Indonesian</p>
 
                                 <div class=" destination-button">
                                     <button type="button" class="btn btn-primary destination-trigger" data-bs-toggle="modal" data-bs-target="#modalDestination" data-index="2">
@@ -365,7 +365,7 @@
                                 </div>
 
                                 <h4>Labuan Bajo</h4>
-                                <p>East Nusa Tenggara, Indonesian</p>
+                                <p><i class="fa-solid fa-location-dot"></i> East Nusa Tenggara, Indonesian</p>
 
                                 <div class="destination-button">
                                     <button type="button" class="btn btn-primary destination-trigger" data-bs-toggle="modal" data-bs-target="#modalDestination" data-index="3">
@@ -615,16 +615,16 @@
 
                         <ul class="bookingFasilitas">
                             <li>
-                                <i class="bi bi-geo-alt"></i> Bali, Raja Ampat, Bromo, Labuan Bajo
+                                <i class="fa-solid fa-location-dot"></i> Bali, Raja Ampat, Bromo, Labuan Bajo
                             </li>
                             <li>
-                                <i class="bi bi-people"></i> Pemandu wisata berpengalaman
+                                <i class="fa-solid fa-people-group"></i> Pemandu wisata berpengalaman
                             </li>
                             <li>
-                                <i class="bi bi-camera"></i> Spot foto terbaik di setiap destinasi
+                                <i class="fa-solid fa-camera"></i> Spot foto terbaik di setiap destinasi
                             </li>
                             <li>
-                                <i class="bi bi-wallet2"></i> Harga jelas, tanpa biaya tersembunyi
+                                <i class="fa-solid fa-wallet"></i> Harga jelas, tanpa biaya tersembunyi
                             </li>
                         </ul>
                     </aside>
@@ -788,14 +788,16 @@
                         <form novalidate id="Contactform">
 
 
-                            <div class="mb-3">
-                            <label for="nama" class="form-label">Nama Lengkap</label>
-                            <input type="text" id="namaContact" class="form-control" placeholder="Masukkan nama anda" required>
-                            </div>
+                            <div class="row">
+                                <div class="col-12 col-md-6 mb-3">
+                                    <label for="nama" class="form-label">Nama Lengkap</label>
+                                    <input type="text" id="namaContact" class="form-control" placeholder="Masukkan nama anda" required>
+                                </div>
 
-                            <div class="mb-3">
-                            <label for="email" class="form-label">Alamat Email</label>
-                            <input type="text" id="emailContact" class="form-control" placeholder="email@gmail.com" required>
+                                <div class="col-12 col-md-6 mb-3">
+                                    <label for="email" class="form-label">Alamat Email</label>
+                                    <input type="email" id="emailContact" class="form-control" placeholder="email@gmail.com" required>
+                                </div>
                             </div>
 
                             <div class="mb-3">
@@ -893,6 +895,10 @@
         </div>
     </footer> 
 
+    <!-- Button back to top -->
+    <button class="button-back-to-top" id="backtotop" onclick="KeatasHalaman()">
+        <i class="fa-solid fa-arrow-up-long"></i>
+    </button>
     
     <!-- Bootstrap -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
@@ -908,7 +914,9 @@
     centeredSlides: false,
     loop: true,
     speed: 600,
-    autoplay: true,
+    autoplay: {
+        delay : 6000,
+    },
 
     pagination: {
         el: '.mySwiper .swiper-pagination',
@@ -940,6 +948,21 @@
     }
     },
     });
+
+    window.addEventListener('scroll', function() {
+            const btntop = document.getElementById('backtotop');
+            if (window.scrollY > 300){
+                btntop.style.display = 'flex';
+            }
+            else {
+                btntop.style.display = 'none';
+            }
+        });
+        function KeatasHalaman(){
+            window.scrollTo({
+                top : 0, behavior: 'smooth'
+            })
+        }
     </script>
     <!-- JavaScript -->
     <script src="Assets/script.js"></script>

@@ -11,6 +11,48 @@ window.addEventListener('scroll', function() {
     }
 });
 
+const navbar = document.querySelector('.navbar');
+const navSections = Array.from(document.querySelectorAll('.navbar-nav a.nav-link[href^="#"]'))
+    .map(function(link) {
+        return {
+            link: link,
+            section: document.getElementById(link.hash.slice(1))
+        };
+    })
+    .filter(function(item) {
+        return item.section;
+    });
+
+function updateActiveNavLink() {
+    if (navSections.length === 0) return;
+
+    const scrollPosition = window.scrollY + (navbar ? navbar.offsetHeight : 0) + 24;
+    let activeSection = navSections[0];
+
+    navSections.forEach(function(item) {
+        const sectionTop = item.section.getBoundingClientRect().top + window.scrollY;
+
+        if (sectionTop <= scrollPosition) {
+            activeSection = item;
+        }
+    });
+
+    navSections.forEach(function(item) {
+        const isActive = item === activeSection;
+        item.link.classList.toggle('active', isActive);
+
+        if (isActive) {
+            item.link.setAttribute('aria-current', 'page');
+        } else {
+            item.link.removeAttribute('aria-current');
+        }
+    });
+}
+
+window.addEventListener('scroll', updateActiveNavLink, { passive: true });
+window.addEventListener('resize', updateActiveNavLink);
+updateActiveNavLink();
+
 const navbarCollapse = document.getElementById('navbarNav');
 
 if (navbarCollapse) {
@@ -34,7 +76,7 @@ const destinations = [
     },
     {
         title: "Papua Barat Daya",
-        description: "Raja Ampat adalah gugusan kepulauan di Papua Barat Daya yang dikenal sebagai surga bahari dengan kekayaan hayati bawah laut tertinggi di dunia. Destinasi ini menjadi impian bagi para pencinta alam dan penyelam berkat pesonanya yang masih sangat alami.",
+        description: "Raja Ampat adalah gugusan kepulauan di Papua Barat Daya yang dikenal sebagai surga bahari dengan kekayaan hayati bawah laut tertinggi di dunia. Destinasi ini menjadi impian bagi para pencinta alam.",
         background: "Assets/images/Raja Ampat.jpg",
     },
     {
@@ -501,10 +543,10 @@ formContact.addEventListener("submit", function(event) {
     event.preventDefault();
     const errorContact = [];
 
-    const conNama = contactNama.value;
-    const conEmail = contactEmail.value;
-    const conSubjek = contactSubjek.value;
-    const conPesan = contactPesan.value;
+    const conNama = contactNama.value.trim();
+    const conEmail = contactEmail.value.trim();
+    const conSubjek = contactSubjek.value.trim();
+    const conPesan = contactPesan.value.trim();
 
     if(conNama ==="") {
         errorContact.push("Nama Pemesan Wajib Diisi  !")
@@ -512,13 +554,15 @@ formContact.addEventListener("submit", function(event) {
 
     if(conEmail ==="") {
         errorContact.push("Alamat email tidak boleh kosong  !")
+    } else if (!conEmail.includes("@")) {
+        errorContact.push("Alamat email harus mengandung karakter @gmail.com !");
     }
 
     if(conSubjek ==="") {
         errorContact.push("Subjek Pesan Wajib Diisi  !")
     }
 
-    if (conPesan) {
+    if (conPesan === "") {
         errorContact.push("Isi pesan wajib diisi !");
     }
 
